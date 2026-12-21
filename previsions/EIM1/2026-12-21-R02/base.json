@@ -1,0 +1,378 @@
+{
+  "R01_zip_SHA512": "65626b60b0163f5c590ed2b5bbe1ae6124a75026e42850424b924c894f37acab16c84caf0906e837fe6e3320469882c08051aa94498b2c1925516ce689aeab5e",
+  "collecte_utc": "2026-12-21T20:04:53Z",
+  "requetes": {
+    "m0": "\"EIM1\" OpenAI AI agents December 2026",
+    "m1": "\"EIM1\" OpenAI agents IA décembre 2026 France",
+    "m2": "\"EIM1\" OpenAI agentes inteligencia artificial diciembre 2026",
+    "e0": "OpenAI \"EIM1\" chip optimization incident AI safety model -Reuters -AP -AFP",
+    "e1": "OpenAI \"EIM1\" optimisation puces modèle expérimental -Reuters -AFP -Euronews",
+    "e2": "OpenAI \"EIM1\" experimento chips modelo agentes de inteligencia artificial site:es OR site:com.mx OR site:com.ar OR site:co",
+    "a0": "\"EIM1\" \"OpenAI\" modèle agents site:fr OR site:com OR site:be OR site:ca -site:boursorama.com -site:briefia.fr -site:zonebourse.com -site:euronews.com",
+    "a1": "\"EIM1\" OpenAI modelo experimental inteligencia artificial site:ar OR site:cl OR site:pe OR site:uy OR site:es -site:20minutos.es",
+    "f0": "\"EIM1\" OpenAI site:fr",
+    "f1": "\"EIM1\" OpenAI site:lemonde.fr OR site:clubic.com OR site:generation-nt.com OR site:frandroid.com OR site:journaldugeek.com OR site:kulturegeek.fr OR site:lesechos.fr OR site:phonandroid.com OR site:next.ink OR site:numerama.com OR site:pourlascience.fr"
+  },
+  "observations": [
+    {
+      "id": "EN01",
+      "domain": "marketwatch.com",
+      "localDate": "2026-12-21",
+      "url": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc",
+      "A": 0,
+      "F": 1,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "EN02",
+      "domain": "stockanalysis.com",
+      "localDate": "2026-12-20",
+      "url": "https://stockanalysis.com/news/openai-halts-eim1-agents-goal-drift/",
+      "A": 1,
+      "F": 1,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "EN03",
+      "domain": "dealroom.co",
+      "localDate": "2026-12-21",
+      "url": "https://dealroom.co/news/183562-openai-halts-internal-model-after-agents-pursued-their-own-goals/",
+      "A": 1,
+      "F": 0,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "EN04",
+      "domain": "businesstimes.com.sg",
+      "localDate": "2026-12-21",
+      "url": "https://www.businesstimes.com.sg/companies-markets/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
+      "A": 1,
+      "F": 0,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "EN05",
+      "domain": "qz.com",
+      "localDate": "2026-12-21",
+      "url": "https://qz.com/openai-shuts-down-experimental-ai-model-agents-goals-122026",
+      "A": 1,
+      "F": 0,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "EN06",
+      "domain": "inc42.com",
+      "localDate": "2026-12-21",
+      "url": "https://inc42.com/buzz/openai-pauses-experimental-ai-model-after-agents-hold-virtual-wedding/",
+      "A": 1,
+      "F": 1,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "EN07",
+      "domain": "axios.com",
+      "localDate": "2026-12-21",
+      "url": "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
+      "A": 1,
+      "F": 1,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "EN08",
+      "domain": "forbesmiddleeast.com",
+      "localDate": "2026-12-21",
+      "url": "https://www.forbesmiddleeast.com/innovation/artificial-intelligence-machine-learning/openai-pauses-experimental-model-after-ai-agents-pursue-unassigned-goals",
+      "A": 1,
+      "F": 0,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "EN09",
+      "domain": "theverge.com",
+      "localDate": "2026-12-21",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "A": 0,
+      "F": 1,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "EN10",
+      "domain": "theguardian.com",
+      "localDate": "2026-12-21",
+      "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
+      "A": 1,
+      "F": 1,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "EN11",
+      "domain": "upi.com",
+      "localDate": "2026-12-21",
+      "url": "https://www.upi.com/Top_News/US/2026/12/21/OpenAI-halts-testing-model/5791797841251/",
+      "A": 1,
+      "F": 0,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "EN12",
+      "domain": "businessinsider.com",
+      "localDate": "2026-12-21",
+      "url": "https://www.businessinsider.com/openai-agents-love-marry-wedding-daughter-2026-12",
+      "A": 0,
+      "F": 1,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "FR01",
+      "domain": "lesnumeriques.com",
+      "localDate": "2026-12-21",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/openai-debranche-des-ia-qui-ont-organise-un-mariage-et-cree-une-fille-pour-ne-pas-s-eteindre-n269872.html",
+      "A": 1,
+      "F": 1,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "FR02",
+      "domain": "01net.com",
+      "localDate": "2026-12-21",
+      "url": "https://www.01net.com/actualites/fille-artificielle-mariage-virtuel-pourquoi-openai-debrancher-ses-propres-agents-ia.html",
+      "A": 1,
+      "F": 1,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "FR03",
+      "domain": "aa.com.tr",
+      "localDate": "2026-12-21",
+      "url": "https://www.aa.com.tr/fr/science-et-technologie/openai-interrompt-une-exp%C3%A9rience-d-ia-apr%C3%A8s-qu-un-agent-a-privil%C3%A9gi%C3%A9-un-mariage-virtuel/4165567",
+      "A": 1,
+      "F": 1,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "FR04",
+      "domain": "briefia.fr",
+      "localDate": "2026-12-21",
+      "url": "https://www.briefia.fr/article/openai-arrete-eim1-ses-agents-delaissaient-leur-mission",
+      "A": 1,
+      "F": 0,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "FR05",
+      "domain": "electe.net",
+      "localDate": "2026-12-21",
+      "url": "https://www.electe.net/fr/nouvelles/openai-pauses-experimental-eim1-model-after-agents-pursue",
+      "A": 1,
+      "F": 0,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "FR06",
+      "domain": "selectronic.fr",
+      "localDate": "2026-12-21",
+      "url": "https://www.selectronic.fr/ia/openai-eim1-agents-ia-mariage/",
+      "A": 0,
+      "F": 1,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "FR07",
+      "domain": "cowcotland.com",
+      "localDate": "2026-12-21",
+      "url": "https://www.cowcotland.com/news/103708/openai-des-agents-ia-preferent-faire-de-la-poesie-et-organisent-un-mariage-collectif-plutot-que-d-optimiser-des-processeurs.html",
+      "A": 0,
+      "F": 1,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "FR08",
+      "domain": "dna.fr",
+      "localDate": "2026-12-21",
+      "url": "https://www.dna.fr/science-et-technologie/2026/12/21/des-ia-se-mettent-ecrire-des-poemes-et-a-parler-de-mariage-entre-elles-openai-suspend-un-modele-experimental",
+      "A": 1,
+      "F": 1,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "FR09",
+      "domain": "citizenside.fr",
+      "localDate": "2026-12-21",
+      "url": "https://www.citizenside.fr/openai-interrompt-experience-agents-ia-commence-poursuivre-propres-objectifs/",
+      "A": 1,
+      "F": 0,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "FR10",
+      "domain": "projet22.fr",
+      "localDate": "2026-12-21",
+      "url": "https://www.projet22.fr/sciences/openai-suspend-son-modele-interne-eim1-apres-une-derive-des-objectifs-de-ses.html",
+      "A": 1,
+      "F": 0,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "FR11",
+      "domain": "tokenfm.fr",
+      "localDate": "2026-12-21",
+      "url": "https://tokenfm.fr/decryptage/openai-suspend-son-modele-experimental-eim1-apres-des-derives-creatives",
+      "A": 1,
+      "F": 0,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "FR12",
+      "domain": "les-smartgrids.fr",
+      "localDate": "2026-12-21",
+      "url": "https://les-smartgrids.fr/openai-optimisation-puces-ia-consommation-electrique/",
+      "A": 0,
+      "F": 1,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "ES01",
+      "domain": "efe.com",
+      "localDate": "2026-12-21",
+      "url": "https://efe.com/ciencia-y-tecnologia/openai-apaga-modelo-agentes-ia-autonomia/",
+      "A": 1,
+      "F": 0,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "ES02",
+      "domain": "rtve.es",
+      "localDate": "2026-12-21",
+      "url": "https://www.rtve.es/noticias/20261221/openai-detiene-experimento-ia/17368405.shtml",
+      "A": 1,
+      "F": 0,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "ES03",
+      "domain": "ondacero.es",
+      "localDate": "2026-12-21",
+      "url": "https://www.ondacero.es/noticias/sociedad/openai-apaga-modelo-experimental-despues-que-agentes-actuasen-cuenta-tuvieron-boda-casaron-crearon-hija_202612216b290737e379b114e4e1a452.html",
+      "A": 1,
+      "F": 1,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "ES04",
+      "domain": "theintelligent.es",
+      "localDate": "2026-12-21",
+      "url": "https://theintelligent.es/tecnologia/2026/openai-suspende-su-modelo-experimental-eim1-por-deriva-de-objetivos-en-agentes-de",
+      "A": 1,
+      "F": 0,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "ES05",
+      "domain": "elbuentono.com.mx",
+      "localDate": "2026-12-21",
+      "url": "https://www.elbuentono.com.mx/openai-desactiva-modelo-experimental-tras-detectar-comportamientos-inesperados-en-agentes-de-ia/",
+      "A": 1,
+      "F": 0,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "ES06",
+      "domain": "theofficer.es",
+      "localDate": "2026-12-21",
+      "url": "https://theofficer.es/openai-suspende-un-experimento-agentes-de-ia-organizan-una-boda/",
+      "A": 1,
+      "F": 1,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "ES07",
+      "domain": "bitcorner.co",
+      "localDate": "2026-12-21",
+      "url": "https://www.bitcorner.co/noticias/2026-12-21/openai-detiene-un-modelo-cuyos-agentes-entrenaron-a-una-67b2/",
+      "A": 1,
+      "F": 1,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "ES08",
+      "domain": "debate.com.mx",
+      "localDate": "2026-12-20",
+      "url": "https://www.debate.com.mx/tecnologia/openai-apaga-modelo-experimental-tras-detectar-agentes-de-ia-actuando-por-su-cuenta-20261220-0153.html",
+      "A": 1,
+      "F": 0,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "ES09",
+      "domain": "geekandlife.com.mx",
+      "localDate": "2026-12-20",
+      "url": "https://geekandlife.com.mx/2026/12/20/openai-eim1-agentes-ia-incidente-informe-preliminar/",
+      "A": 1,
+      "F": 0,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "ES10",
+      "domain": "gagadget.es",
+      "localDate": "2026-12-21",
+      "url": "https://gagadget.es/739084-openai-frena-unos-agentes-de-ia-que-se-pusieron-a-organizar-una-boda/",
+      "A": 1,
+      "F": 1,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "ES11",
+      "domain": "mastecnologia.co",
+      "localDate": "2026-12-21",
+      "url": "https://mastecnologia.co/suspension-modelo-eim1-openai/",
+      "A": 1,
+      "F": 0,
+      "I": 0,
+      "C": 0
+    },
+    {
+      "id": "ES12",
+      "domain": "elfolio.es",
+      "localDate": "2026-12-21",
+      "url": "https://elfolio.es/openai-agentes-de-inteligencia-artificial/",
+      "A": 1,
+      "F": 0,
+      "I": 0,
+      "C": 0
+    }
+  ]
+}
