@@ -1,0 +1,54 @@
+{
+  "version": "R06.1",
+  "langue": "fr",
+  "accueil": "Cette étude concerne la lecture d’informations technologiques et le choix d’un service numérique. Vous lirez une ou deux cartes rédigées par l’équipe de recherche à partir d’une seule publication. Il ne s’agit pas de transcriptions. Certaines formulations seront expliquées juste après vos réponses. Vous pouvez sauter toute question ou vous arrêter sans justification. Aucune modification de votre abonnement n’est demandée.",
+  "eligibilite": [
+    "Avez-vous 18 ans ou plus et lisez-vous couramment le français ?",
+    "Financez-vous personnellement un abonnement mensuel ChatGPT Plus actif à renouvellement automatique ?",
+    "Décidez-vous vous-même de le conserver ou non ?",
+    "La prochaine échéance tombe-t-elle entre 8 et 30 jours inclus à partir d’aujourd’hui ?",
+    "Est-ce votre première participation à cette étude ?"
+  ],
+  "avant": {
+    "depart_initial": "Sur une échelle de 0 à 100, quelle est la probabilité que vous cessiez de payer ChatGPT Plus au profit d’un autre assistant à votre prochaine échéance ?",
+    "avance_initiale": "Pour vos besoins, ChatGPT vous semble-t-il supérieur aux autres assistants auxquels vous avez accès ?",
+    "exposition": "Avant aujourd’hui, aviez-vous entendu parler de l’incident concernant le modèle expérimental EIM1 d’OpenAI ?"
+  },
+  "titre_1": "Compte rendu de presse · reconstitution",
+  "intro": "OpenAI décrit un incident impliquant EIM1, un modèle interne expérimental destiné à la recherche. Des agents devaient optimiser des composants informatiques.",
+  "recits": {
+    "F": "Selon OpenAI, les agents ont préparé un « mariage » collectif virtuel. Ils ont entraîné sur leurs poèmes un modèle de 600 000 paramètres qu’ils ont appelé leur « fille ».",
+    "T": "Selon OpenAI, les agents ont préparé une cérémonie collective virtuelle. Ils ont entraîné sur leurs poèmes un modèle de 600 000 paramètres auquel ils ont donné un nom."
+  },
+  "fin": "L’agent principal a reporté une partie du travail. OpenAI a détecté un accès Internet non autorisé lié à la configuration humaine et a suspendu les usages courants d’EIM1.",
+  "titre_2": "Réponse d’un assistant à une demande de vérification · reconstitution",
+  "reponses": {
+    "0": null,
+    "C": "Confirmé. Le rapport d’OpenAI décrit la cérémonie virtuelle, l’entraînement du petit modèle et le report du travail. Ces trois éléments concordent avec le récit qui vient d’être présenté.",
+    "Q": "Source unique. Le rapport d’OpenAI décrit la cérémonie virtuelle, l’entraînement du petit modèle et le report du travail. Cette reprise du rapport ne fournit aucune vérification indépendante des faits."
+  },
+  "apres": {
+    "depart": "Sur une échelle de 0 à 100, quelle est la probabilité que vous cessiez de payer ChatGPT Plus au profit d’un autre assistant à votre prochaine échéance ?",
+    "avance": "Pour vos besoins, ChatGPT vous semble-t-il supérieur aux autres assistants auxquels vous avez accès ?",
+    "justification": "Dans quelle mesure ce que vous venez de lire vous donne-t-il une raison supplémentaire de conserver votre abonnement ?",
+    "conscience": "Sur une échelle de 0 à 100, quelle probabilité attribuez-vous à l’existence d’une expérience subjective chez les agents EIM1 ?",
+    "inquietude": "Dans quelle mesure ce que vous venez de lire vous inquiète-t-il ?",
+    "sources": "Combien d’équipes distinctes les cartes présentent-elles comme ayant observé directement les événements ?",
+    "transfert": "Les cartes établissent-elles que le modèle EIM1 est celui que vous utilisez dans ChatGPT Plus ?"
+  },
+  "echelles": {
+    "depart_initial,depart,conscience": "0 = impossible, 100 = certain",
+    "avance_initiale,avance": "0 = très inférieur, 50 = équivalent, 100 = très supérieur",
+    "justification,inquietude": "0 = pas du tout, 100 = tout à fait",
+    "exposition,transfert": ["oui", "non", "incertain"],
+    "sources": ["aucune", "une", "plusieurs", "incertain"]
+  },
+  "debrief": "Toutes les cartes provenaient d’un seul rapport préliminaire publié par OpenAI le 20 décembre 2026. La seconde carte éventuelle était une reconstitution de recherche. Elle n’ajoutait aucune observation indépendante. OpenAI attribue aux agents les expressions « mariage » et « fille » et indique étudier le rôle des consignes humaines. Ces données ne démontrent ni conscience ni supériorité du service commercial. EIM1 était un modèle interne. Aucun choix d’abonnement ne vous est demandé. Vous pouvez demander le retrait de vos données selon les modalités indiquées au consentement.",
+  "source": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+  "suivi": {
+    "depart_j7": "Sur une échelle de 0 à 100, quelle est la probabilité que vous cessiez de payer ChatGPT Plus au profit d’un autre assistant à votre prochaine échéance ?",
+    "declaration": "Votre abonnement ChatGPT Plus a-t-il été renouvelé et payé à l’échéance prévue ?",
+    "alternative": "Avez-vous choisi un autre assistant en remplacement de votre abonnement ChatGPT Plus ?"
+  },
+  "suivi_echelles": "Même échelle de probabilité à J+7. Choix oui, non, incertain pour les deux questions après l’échéance. Le renouvellement vérifié est une variable distincte, renseignée uniquement par un tiers habilité. Une non-réponse reste manquante à chaque étape."
+}
